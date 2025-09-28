@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.container {
+  @apply py-2.5 px-10 md:px-14 xl:px-28;
+  max-width: 1990px;
+  margin: 0 auto;
+}
+
+button {
+  cursor: pointer;
+}
+button:hover {
+  opacity: 0.8;
+}
+
+input:checked {
+  background-color: white;
+}
